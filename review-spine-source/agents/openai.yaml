@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReviewSpine Source"
+  short_description: "Identify textbooks and legal digital access"
+  default_prompt: "Use $review-spine-source to identify this textbook and find legal digital access or official resources."

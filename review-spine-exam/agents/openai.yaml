@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReviewSpine Exam"
+  short_description: "Align questions and generate grounded mock exams"
+  default_prompt: "Use $review-spine-exam to map my past papers to knowledge points and generate a blueprint-grounded mock exam."

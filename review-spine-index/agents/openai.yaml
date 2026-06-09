@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReviewSpine Index"
+  short_description: "Index course materials into review artifacts"
+  default_prompt: "Use $review-spine-index to split my course materials into chapters, knowledge points, formulas, examples, and exercises."

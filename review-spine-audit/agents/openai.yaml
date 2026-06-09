@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReviewSpine Audit"
+  short_description: "Audit review artifacts for coverage and grounding"
+  default_prompt: "Use $review-spine-audit to check my ReviewSpine review pack for missing artifacts, weak grounding, and exam coverage gaps."

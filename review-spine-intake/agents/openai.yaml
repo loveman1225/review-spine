@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReviewSpine Intake"
+  short_description: "Collect review configuration for ReviewSpine"
+  default_prompt: "Use $review-spine-intake to configure my course, textbook, exam scene, materials, and outputs."

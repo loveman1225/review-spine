@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReviewSpine"
+  short_description: "Material-grounded review and exam workflow"
+  default_prompt: "Use $review-spine to build a source-grounded review pack from my textbook and exam materials."
